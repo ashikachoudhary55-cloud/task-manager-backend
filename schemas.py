@@ -8,3 +8,7 @@ class TaskCreate(BaseModel):
 class UserCreate(BaseModel):
     email: EmailStr
     password: str = Field(min_length=8)
+
+
+class TaskStatusUpdate(BaseModel):
+    completed: bool
